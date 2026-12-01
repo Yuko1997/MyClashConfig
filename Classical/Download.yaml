@@ -19,6 +19,7 @@ payload:
   - DOMAIN-SUFFIX,releases.ubuntu.com
   - DOMAIN-SUFFIX,dm.s.kaspersky-labs.com
   - DOMAIN-SUFFIX,veai-models.topazlabs.com
+  - DOMAIN-SUFFIX,sfdataservice.microsoft.com
 
   # AI
   - DOMAIN-SUFFIX,gpt4all.io
