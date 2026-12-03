@@ -5,3 +5,4 @@ payload:
   - DOMAIN-SUFFIX,api.commandcode.ai
   - DOMAIN-SUFFIX,api.experientiallabs.ai
   - DOMAIN-SUFFIX,api.mistral.ai
+  - DOMAIN-SUFFIX,console.mistral.ai
