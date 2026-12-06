@@ -1,5 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,release-assets.githubusercontent.com
+  - DOMAIN-SUFFIX,usemagpie.ai
   - DOMAIN-SUFFIX,api.deeprelay.ai
   - DOMAIN-SUFFIX,opencode.ai
   - DOMAIN-SUFFIX,kenari.id
